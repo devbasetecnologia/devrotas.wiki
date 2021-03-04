@@ -38,6 +38,7 @@ R:
 |<center> **Modalidade Mensalidade suporte e manutenção fixos**</center>     | |
 |-----------|:-----------|
 | <font color="#25396C">**Taxa de geração do App e licença de uso ilimitado***</font>                                                          | **R$ 9.900,00**                               |
+| <font color="#25396C">**Investimento Mensal***</font>                                | **R$ 3.000,00** fixos                    |
 | **Obs: nessa modalidade os custos com servidor ficam sob responsabiledade do cliente
 
 # **Posso fazer um teste no sistema para verificar se atende as minhas necessidades?**
