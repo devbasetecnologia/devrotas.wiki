@@ -31,7 +31,7 @@ R:
 |<center> **Modalidade Mensalidade por Veículos**</center>     | |
 |-----------|:-----------|
 | <font color="#25396C">**Taxa de geração do App***</font>                                                          | **R$ 3.499,00**                               |
-| <font color="#25396C">**Investimento Mensal***</font>                                | **R$ 24,90** por motorista                    |
+| <font color="#25396C">**Investimento Mensal***</font>                                | **R$ 24,90** por veículo                    |
 | <font color="#25396C">**Consumo mínimo***</font>                                                                  | **R$ 699,00**                                 |
 
 ## **Dev Rotas "Licença de uso ilimitado"**
