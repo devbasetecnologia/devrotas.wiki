@@ -30,16 +30,25 @@ R:
 ## **Dev Rotas "Pago pelo uso"**
 |<center> **Modalidade Mensalidade por Veículos**</center>     | |
 |-----------|:-----------|
-| <font color="#25396C">**Taxa de geração do App***</font>                                                          | **R$ 3.499,00**                               |
+| <font color="#25396C">**Taxa de Setup***</font>                                                          | **R$ 2.499,00**                               |
 | <font color="#25396C">**Investimento Mensal***</font>                                | **R$ 24,90** por veículo                    |
 | <font color="#25396C">**Consumo mínimo***</font>                                                                  | **R$ 699,00**                                 |
 
-## **Dev Rotas "Licença de uso ilimitado"**
-|<center> **Modalidade Mensalidade suporte e manutenção fixos**</center>     | |
-|-----------|:-----------|
-| <font color="#25396C">**Taxa de geração do App e licença de uso ilimitado***</font>                                                          | **R$ 9.900,00**                               |
-| <font color="#25396C">**Investimento Mensal***</font>                                | **R$ 3.000,00** fixos                    |
-| **Obs: nessa modalidade os custos com servidor ficam sob responsabiledade do cliente
+**OU**
+
+|<center> **Modalidade Mensalidade por Quantidade de Pedidos/Entregas**</center>     | ||
+|-----------|:-----------|:-----------|
+| <font color="#25396C">**Taxa de Setup***</font>                                                          || **R$ 2.499,00**                               |
+| <font color="#25396C">**Quantidade de Pedidos no mês**</font>                                                          | <font color="#25396C">**Valor por Pedido**</font>| <font color="#25396C">**Consumo Mínimo**</font>
+|Até 5.000 | R$ 0,34 | R$ 699,00
+|De 5.001 Até 10.000 | R$ 0,29 | R$ 1.700,00
+|De 10.001 Até 25.000 | R$ 0,27 | R$ 2.900,00
+|De 25.001 Até 50.000 | R$ 0,24 | R$ 6.750,00
+|De 50.001 Até 75.000 | R$ 0,22 | R$ 12.000,00
+|De 75.001 Até 100.000 | R$ 0,19 | R$ 16.500,00
+|Acima de 100.000 | R$ 0,15 | R$ 19.000,00
+| **Obs: A quantidade de pedidos para cálculo de cobrança é a quantidade total de pedidos criados, não somente os entregues.**
+| **Obs 2: Com essa modalidade a quantidade de motoristas é ilimitada.**
 
 # **Posso fazer um teste no sistema para verificar se atende as minhas necessidades?**
 R: Claro!  
